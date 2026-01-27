@@ -79,7 +79,7 @@ curl -X POST http://localhost:8080/users \
 ## Fluxo de Operação
 
 1. Cliente faz requisição HTTP
-2. Handler recebe a requisição e decodifica o JSON
+2. Handler recebe a requisição e git pdecodifica o JSON
 3. Service executa a lógica de negócio (validações, permissões via etcd)
 4. Repository persiste os dados no PostgreSQL
 5. Resposta HTTP é retornada ao cliente
